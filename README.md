@@ -72,6 +72,7 @@ To run the test suite:
 
 ```bash
 python -m unittest discover -s tests -v
+```
 
 ## Learning Objectives
 
