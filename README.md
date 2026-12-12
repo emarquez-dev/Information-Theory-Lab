@@ -57,7 +57,7 @@ The architecture aims to keep the mathematical logic independent of the graphica
 
 - **Language:** Python
 - **GUI Framework:** To be determined
-- **Testing:** pytest
+- **Testing:** Python unittest
 - **Version Control:** Git and GitHub
 
 ## Getting Started
@@ -66,7 +66,12 @@ Installation and execution instructions will be added as the initial application
 
 ## Testing
 
-The project will use automated tests to validate the correctness of its mathematical implementations and core functionality.
+The project uses Python's built-in `unittest` framework to validate the correctness of its mathematical implementations and core functionality.
+
+To run the test suite:
+
+```bash
+python -m unittest discover -s tests -v
 
 ## Learning Objectives
 
