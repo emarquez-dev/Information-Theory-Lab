@@ -18,8 +18,3 @@ def shannon_entropy(text: str) -> float:
         entropy -= probability * log2(probability)
 
     return entropy
-
-
-print(shannon_entropy("aaaa"))
-print(shannon_entropy("abab"))
-print(shannon_entropy("abcd"))
