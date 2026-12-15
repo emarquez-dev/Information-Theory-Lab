@@ -14,17 +14,16 @@ This concept allows us to quantify the intuitive relationship between probabilit
 
 ## 2. Mathematical Definition
 
-The self-information of an event \(x\) is defined as:
+The self-information of an event $x$ is defined as:
 
-\[
+$$
 I(x) = -\log_2(P(x))
-\]
+$$
 
 Where:
-
-- \(I(x)\) is the information associated with event \(x\).
-- \(P(x)\) is the probability of the event.
-- \(\log_2\) is the logarithm with base 2.
+- $I(x)$ is the information associated with event $x$.
+- $P(x)$ is the probability of the event.
+- $\log_2$ is the logarithm with base 2.
 
 The result is expressed in **bits**.
 
@@ -48,21 +47,21 @@ Consider the following examples:
 
 For example, if an event has a probability of 0.25:
 
-\[
+$$
 I(x) = -\log_2(0.25)
-\]
+$$
 
 Since:
 
-\[
+$$
 \log_2(0.25) = -2
-\]
+$$
 
 We obtain:
 
-\[
+$$
 I(x) = 2 \text{ bits}
-\]
+$$
 
 This means that the occurrence of an event with a probability of 0.25 provides two bits of information.
 
@@ -76,27 +75,27 @@ A bit represents the amount of information required to distinguish between two e
 
 For example, consider two possible outcomes with equal probability:
 
-\[
+$$
 P(A) = P(B) = \frac{1}{2}
-\]
+$$
 
 The self-information of either outcome is:
 
-\[
+$$
 I(A) = -\log_2(1/2) = 1 \text{ bit}
-\]
+$$
 
 Now consider four equally probable outcomes:
 
-\[
+$$
 P(x) = \frac{1}{4}
-\]
+$$
 
 Their self-information is:
 
-\[
+$$
 I(x) = -\log_2(1/4) = 2 \text{ bits}
-\]
+$$
 
 Two bits are sufficient to distinguish between four equally probable alternatives.
 
@@ -106,41 +105,41 @@ This establishes an important connection between Information Theory and binary r
 
 An important property of self-information is that the information associated with independent events occurring together is equal to the sum of their individual information values.
 
-For two independent events \(A\) and \(B\):
+For two independent events $A$ and $B$:
 
-\[
+$$
 P(A,B) = P(A) \cdot P(B)
-\]
+$$
 
 The self-information of their joint occurrence is:
 
-\[
+$$
 I(A,B) = -\log_2(P(A) \cdot P(B))
-\]
+$$
 
 Using the logarithm property:
 
-\[
+$$
 I(A,B) = -\log_2(P(A)) - \log_2(P(B))
-\]
+$$
 
 Therefore:
 
-\[
+$$
 I(A,B) = I(A) + I(B)
-\]
+$$
 
 For example, consider two independent coin tosses. The probability of obtaining heads in both tosses is:
 
-\[
+$$
 P(A,B) = \frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}
-\]
+$$
 
 The joint self-information is:
 
-\[
+$$
 I(A,B) = -\log_2(1/4) = 2 \text{ bits}
-\]
+$$
 
 Each individual outcome provides one bit, so their combined information is two bits.
 
@@ -168,9 +167,9 @@ The function first calculates the relative frequency of the character and then a
 
 The mathematical operation is:
 
-\[
+$$
 I(x) = -\log_2(P(x))
-\]
+$$
 
 **Implementation note:** If a character does not appear in the text, its empirical probability is zero. Since the logarithm of zero is undefined, the implementation raises a `ValueError` in this situation.
 

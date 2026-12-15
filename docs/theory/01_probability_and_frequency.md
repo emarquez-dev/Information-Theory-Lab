@@ -10,13 +10,13 @@ In Information Theory Lab, these concepts are used to analyze text and estimate 
 
 In probability theory, a random experiment is a process whose outcome is not known with certainty before it takes place.
 
-The **sample space**, usually denoted by \(\Omega\), is the set of all possible outcomes of a random experiment.
+The **sample space**, usually denoted by $\Omega$, is the set of all possible outcomes of a random experiment.
 
 For example, when rolling a six-sided die:
 
-\[
+$$
 \Omega = \{1,2,3,4,5,6\}
-\]
+$$
 
 When analyzing a text, we can define a random experiment as selecting one position uniformly at random and observing the character at that position.
 
@@ -28,9 +28,9 @@ BANANA
 
 The set of distinct observed characters is:
 
-\[
+$$
 \Omega_{\text{observed}} = \{B,A,N\}
-\]
+$$
 
 Although the possible character set (alphabet) may contain many other characters, only three distinct characters appear in this particular text.
 
@@ -40,9 +40,9 @@ The **absolute frequency** of an outcome indicates how many times it occurs with
 
 It can be expressed as:
 
-\[
+$$
 n(x) = \text{number of occurrences of } x
-\]
+$$
 
 For the text `BANANA`, the absolute frequencies are:
 
@@ -55,11 +55,11 @@ For the text `BANANA`, the absolute frequencies are:
 
 The sum of the absolute frequencies of all observed outcomes equals the total number of observations:
 
-\[
+$$
 \sum_{x \in \Omega_{\text{observed}}} n(x) = N
-\]
+$$
 
-Where \(N\) represents the total number of observations.
+Where $N$ represents the total number of observations.
 
 ## 4. Relative Frequency
 
@@ -67,40 +67,39 @@ Absolute frequency tells us how many times an outcome occurs, but it does not di
 
 The **relative frequency** measures this proportion:
 
-\[
+$$
 f(x) = \frac{n(x)}{N}
-\]
+$$
 
 Where:
-
-- \(n(x)\) is the absolute frequency of outcome \(x\).
-- \(N\) is the total number of observations.
+- $n(x)$ is the absolute frequency of outcome $x$.
+- $N$ is the total number of observations.
 
 For `BANANA`:
 
 | Character | Absolute frequency | Relative frequency |
 |---|---:|---:|
-| B | 1 | \(1/6 \approx 0.167\) |
-| A | 3 | \(3/6 = 0.5\) |
-| N | 2 | \(2/6 \approx 0.333\) |
+| B | 1 | $1/6 \approx 0.167$ |
+| A | 3 | $3/6 = 0.5$ |
+| N | 2 | $2/6 \approx 0.333$ |
 
 Relative frequencies have two important properties:
 
 **1. Every relative frequency is between 0 and 1:**
 
-\[
+$$
 0 \leq f(x) \leq 1
-\]
+$$
 
 **2. The sum of the relative frequencies of all observed outcomes equals 1:**
 
-\[
+$$
 \sum_{x \in \Omega_{\text{observed}}} f(x) = 1
-\]
+$$
 
 This follows directly from the definition:
 
-\[
+$$
 \sum_x \frac{n(x)}{N}
 =
 \frac{\sum_x n(x)}{N}
@@ -108,7 +107,7 @@ This follows directly from the definition:
 \frac{N}{N}
 =
 1
-\]
+$$
 
 ## 5. From Relative Frequency to Probability
 
@@ -116,9 +115,9 @@ Relative frequency provides a way to estimate probabilities from observed data.
 
 If we select a position uniformly at random from `BANANA`, the probability of observing the character `A`, according to the empirical distribution of this text, is:
 
-\[
+$$
 P(A) = \frac{3}{6} = 0.5
-\]
+$$
 
 This means that 50% of the positions in this particular text contain the character `A`.
 
@@ -146,9 +145,9 @@ The current implementation includes two functions:
 
 The relationship between absolute and relative frequency can be expressed mathematically as:
 
-\[
+$$
 f(x) = \frac{n(x)}{N}
-\]
+$$
 
 In the current implementation, this calculation corresponds to the following Python operations:
 

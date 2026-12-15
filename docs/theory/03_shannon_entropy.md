@@ -18,28 +18,27 @@ Shannon entropy is defined as the expected value of the self-information of a ra
 
 It can be expressed as:
 
-\[
+$$
 H(X) = \sum_{x \in \mathcal{X}} P(x)I(x)
-\]
+$$
 
 Where:
-
-- \(X\) represents a random variable.
-- \(\mathcal{X}\) is the set of its possible outcomes.
-- \(P(x)\) is the probability of outcome \(x\).
-- \(I(x)\) is the self-information associated with outcome \(x\).
+- $X$ represents a random variable.
+- $\mathcal{X}$ is the set of its possible outcomes.
+- $P(x)$ is the probability of outcome $x$.
+- $I(x)$ is the self-information associated with outcome $x$.
 
 By substituting the definition of self-information:
 
-\[
+$$
 I(x) = -\log_2(P(x))
-\]
+$$
 
 We obtain the standard Shannon entropy formula:
 
-\[
+$$
 H(X) = -\sum_{x \in \mathcal{X}} P(x)\log_2(P(x))
-\]
+$$
 
 When using logarithms with base 2, entropy is measured in bits.
 
@@ -59,26 +58,26 @@ Consider the text `BANANA`:
 
 The arithmetic mean of these values would be:
 
-\[
+$$
 \frac{2.585 + 1 + 1.585}{3} \approx 1.723
-\]
+$$
 
 However, this calculation gives equal importance to all three characters, despite their different probabilities.
 
 Instead, Shannon entropy uses a weighted average:
 
-\[
+$$
 H(X) =
 \frac{1}{6}(2.585) +
 \frac{1}{2}(1) +
 \frac{1}{3}(1.585)
-\]
+$$
 
 The result is:
 
-\[
+$$
 H(X) \approx 1.459 \text{ bits}
-\]
+$$
 
 This represents the expected self-information obtained when selecting a position uniformly at random from the text.
 
@@ -92,19 +91,19 @@ Consider two different sources, each capable of generating four possible symbols
 
 All outcomes have the same probability:
 
-\[
+$$
 P(A)=P(B)=P(C)=P(D)=0.25
-\]
+$$
 
 The entropy is:
 
-\[
+$$
 H(X) = -4(0.25\log_2(0.25))
-\]
+$$
 
-\[
+$$
 H(X)=2\text{ bits}
-\]
+$$
 
 Since all outcomes are equally probable, it is difficult to predict which one will occur.
 
@@ -112,25 +111,25 @@ Since all outcomes are equally probable, it is difficult to predict which one wi
 
 Now consider a distribution where one outcome is much more probable:
 
-\[
+$$
 P(A)=0.85
-\]
+$$
 
-\[
+$$
 P(B)=P(C)=P(D)=0.05
-\]
+$$
 
 The entropy is:
 
-\[
+$$
 H(X) =
 -0.85\log_2(0.85)
 -3(0.05\log_2(0.05))
-\]
+$$
 
-\[
+$$
 H(X)\approx 0.848\text{ bits}
-\]
+$$
 
 Since outcome A is much more likely than the others, the source is more predictable and has lower entropy.
 
@@ -147,9 +146,9 @@ Shannon entropy has several important mathematical properties.
 
 Entropy is always greater than or equal to zero:
 
-\[
+$$
 H(X)\geq 0
-\]
+$$
 
 This follows from the fact that probabilities belong to the interval between 0 and 1.
 
@@ -159,39 +158,39 @@ Entropy is zero when an outcome is certain.
 
 For example, if:
 
-\[
+$$
 P(A)=1
-\]
+$$
 
 Then:
 
-\[
+$$
 H(X)=-1\log_2(1)=0
-\]
+$$
 
 There is no uncertainty about which outcome will occur.
 
 ### 5.3 Maximum Entropy
 
-For a random variable with \(n\) possible outcomes, entropy reaches its maximum when all outcomes are equally probable.
+For a random variable with $n$ possible outcomes, entropy reaches its maximum when all outcomes are equally probable.
 
 In this case:
 
-\[
+$$
 P(x)=\frac{1}{n}
-\]
+$$
 
 The maximum entropy is:
 
-\[
+$$
 H_{\max}(X)=\log_2(n)
-\]
+$$
 
 For example, if there are four equally probable outcomes:
 
-\[
+$$
 H_{\max}(X)=\log_2(4)=2\text{ bits}
-\]
+$$
 
 This property establishes the maximum possible uncertainty for a given number of outcomes.
 
@@ -203,9 +202,9 @@ Therefore, the entropy of the empirical character distribution can be interprete
 
 For the text `BANANA`:
 
-\[
+$$
 H(X)\approx 1.459\text{ bits/character}
-\]
+$$
 
 This does not mean that every character individually contains exactly 1.459 bits of information.
 
@@ -232,9 +231,9 @@ The conceptual procedure is:
 
 The mathematical expression is:
 
-\[
+$$
 H(X)=-\sum_{x\in\mathcal{X}}P(x)\log_2(P(x))
-\]
+$$
 
 The implementation only iterates over characters observed in the text. Therefore, it does not need to calculate terms corresponding to characters with zero probability.
 
