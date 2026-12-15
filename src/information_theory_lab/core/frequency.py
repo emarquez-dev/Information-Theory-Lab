@@ -5,17 +5,17 @@ def relative_frequency(character: str, text: str) -> float:
     return text.count(character) / len(text)
 
 
-def build_frequency_table(text: str) -> dict[str, int]:
-    if len(text) == 0:
-        raise ValueError("Text cannot be empty")
+def build_frequency_table(sequence: str | bytes) -> dict[str | int, int]:
+    if len(sequence) == 0:
+        raise ValueError("Sequence cannot be empty")
 
     frequency = {}
 
-    for character in text:
-        if character in frequency:
-            frequency[character] += 1
+    for element in sequence:
+        if element in frequency:
+            frequency[element] += 1
         else:
-            frequency[character] = 1
+            frequency[element] = 1
 
     return frequency
 
