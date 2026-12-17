@@ -126,39 +126,39 @@ The algorithm proceeds as follows:
 
 Combine D (1) and C (2):
 
-\[
+$$
 1 + 2 = 3
-\]
+$$
 
 The new node has frequency 3.
 
 The remaining nodes are:
 
-\[
+$$
 \{A:8,\ B:4,\ DC:3\}
-\]
+$$
 
 **Iteration 2**
 
 Combine DC (3) and B (4):
 
-\[
+$$
 3 + 4 = 7
-\]
+$$
 
 The remaining nodes are:
 
-\[
+$$
 \{A:8,\ BDC:7\}
-\]
+$$
 
 **Iteration 3**
 
 Combine BDC (7) and A (8):
 
-\[
+$$
 7 + 8 = 15
-\]
+$$
 
 Only one node remains, so the tree is complete.
 
@@ -200,9 +200,9 @@ For the example:
 
 Therefore, encoding the entire sequence requires:
 
-\[
+$$
 L = \sum_{x \in \mathcal{X}} n(x)l(x)
-\]
+$$
 
 Where:
 - \(n(x)\) is the frequency of symbol \(x\).
@@ -210,23 +210,23 @@ Where:
 
 The average number of bits per symbol is:
 
-\[
+$$
 \bar{L} = \frac{L}{N}
-\]
+$$
 
 For this example:
 
-\[
+$$
 \bar{L} = \frac{25}{15} \approx 1.667
-\]
+$$
 
 The average encoded length is approximately 1.667 bits per symbol.
 
 For comparison, a fixed-length encoding of four symbols requires two bits per symbol, resulting in:
 
-\[
+$$
 15 \times 2 = 30 \text{ bits}
-\]
+$$
 
 Huffman coding therefore reduces the encoded size from 30 bits to 25 bits in this example, excluding the overhead required to store or transmit the coding tree.
 
@@ -234,17 +234,17 @@ Huffman coding therefore reduces the encoded size from 30 bits to 25 bits in thi
 
 Shannon entropy measures the theoretical uncertainty of a probability distribution:
 
-\[
+$$
 H(X) = -\sum_{x \in \mathcal{X}} P(x)\log_2(P(x))
-\]
+$$
 
 It also provides a lower bound on the average code length achievable by an ideal lossless encoding under the corresponding source model.
 
 For a binary prefix-free code, the average code length is bounded by:
 
-\[
+$$
 H(X) \leq \bar{L}
-\]
+$$
 
 Huffman coding produces an optimal prefix-free binary code for a given set of symbol frequencies, minimizing the average code length among such codes.
 
@@ -350,9 +350,9 @@ Converts the resulting binary string into a sequence of actual bytes.
 
 Since the binary string may not have a length divisible by eight, the function calculates the required padding:
 
-\[
+$$
 p = (8 - (L \bmod 8)) \bmod 8
-\]
+$$
 
 Where:
 - \(L\) is the original number of encoded bits.
