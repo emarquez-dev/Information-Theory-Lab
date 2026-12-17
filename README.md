@@ -13,32 +13,40 @@ The project aims to combine mathematical foundations with practical software imp
 
 ## Current Development Status
 
-**Phase 1 – Text Analyzer**
+The project is currently focused on developing its core mathematical algorithms and establishing the foundations for the desktop application.
 
-The initial development phase focuses on building a text analysis engine capable of examining textual data and extracting its statistical and informational properties.
+**Phase 1 – Text Analysis and Information Measurement**
 
-Planned initial capabilities:
+Implemented core functionality:
 
-- Text input through the application or `.txt` files.
 - Character frequency analysis.
 - Symbol probability calculation.
 - Self-information calculation.
 - Shannon entropy calculation.
-- Tabular and graphical data visualization.
 
-The analyzer will initially preserve the original text content, supporting Unicode and configurable normalization options.
+**Phase 2 – Data Compression Fundamentals**
+
+Implemented compression components:
+
+- Generic Min-Heap data structure.
+- Huffman tree construction.
+- Huffman code generation.
+- Byte-oriented encoding and decoding.
+- Bit packing and padding management.
+
+These components provide the foundations for lossless data compression. A complete compressed file format and integration with the graphical interface have not yet been implemented.
 
 ## Planned Features
 
 The project is expected to evolve through several development phases:
 
-| Phase | Description |
-|---|---|
-| 1 | Text analysis and information measurement |
-| 2 | Data compression fundamentals |
-| 3 | Entropy coding and arithmetic coding |
-| 4 | N-gram analysis and statistical language models |
-| 5 | Advanced information analysis and model-based comparisons |
+| Phase | Description | Status |
+|---|---|---|
+| 1 | Text analysis and information measurement | In progress |
+| 2 | Data compression fundamentals | In progress |
+| 3 | Entropy coding and arithmetic coding | Planned |
+| 4 | N-gram analysis and statistical language models | Planned |
+| 5 | Advanced information analysis and model-based comparisons | Planned |
 
 These phases represent the development roadmap and are not necessarily available in the current version.
 
@@ -56,7 +64,7 @@ The architecture aims to keep the mathematical logic independent of the graphica
 ## Technologies
 
 - **Language:** Python
-- **GUI Framework:** To be determined
+- **GUI Framework:** PySide6
 - **Testing:** Python unittest
 - **Version Control:** Git and GitHub
 
