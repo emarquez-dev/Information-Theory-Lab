@@ -1,7 +1,7 @@
 
 import unittest
 
-from src.information_theory_lab.core.compression.huffman import (
+from information_theory_lab.core.compression.huffman import (
     Node,
     build_huffman_tree
 )

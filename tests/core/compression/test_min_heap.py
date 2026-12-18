@@ -2,7 +2,7 @@
 import unittest
 from dataclasses import dataclass
 
-from src.information_theory_lab.core.compression.min_heap import MinHeap
+from information_theory_lab.core.compression.min_heap import MinHeap
 
 
 @dataclass

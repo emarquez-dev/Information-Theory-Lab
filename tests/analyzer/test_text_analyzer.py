@@ -2,7 +2,7 @@
 import unittest
 from math import log2
 
-from src.information_theory_lab.application.text_analyzer import analyze_text
+from information_theory_lab.application.text_analyzer import analyze_text
 
 
 class TestAnalyzeText(unittest.TestCase):
