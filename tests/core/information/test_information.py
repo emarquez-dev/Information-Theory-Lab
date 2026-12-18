@@ -2,7 +2,7 @@
 import unittest
 from math import isclose, log2
 
-from src.information_theory_lab.core.information import (
+from information_theory_lab.core.information.information import (
     self_information,
     shannon_entropy
 )

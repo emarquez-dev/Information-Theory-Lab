@@ -1,8 +1,8 @@
 
 from dataclasses import dataclass
 
-from src.information_theory_lab.core.frequency import build_frequency_table
-from src.information_theory_lab.core.information import shannon_entropy
+from information_theory_lab.core.information.frequency import build_frequency_table
+from information_theory_lab.core.information.information import shannon_entropy
 
 
 @dataclass

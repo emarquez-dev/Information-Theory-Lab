@@ -1,7 +1,7 @@
 
 import unittest
 
-from src.information_theory_lab.core.frequency import (
+from information_theory_lab.core.information.frequency import (
     relative_frequency,
     build_frequency_table
 )
